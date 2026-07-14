@@ -1,0 +1,227 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Steve Eding — Développeur Full Stack Web & Mobile basé à Douala, Cameroun. Disponible en freelance.">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;600;700&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+    <link rel="icon" type="image/x-icon" href="favicon.ico">
+    <title>Steve Eding — Développeur Full Stack</title>
+</head>
+<body>
+
+    <!-- Barre de progression du scroll -->
+    <div class="scroll-progress" id="scrollProgress"></div>
+
+    <header>
+        <div class="nav-wrap">
+            <div class="logo-tab">
+                <span class="logo-dot" aria-hidden="true"></span>
+                <span class="logo-text">steve<span class="accent">.eding</span></span>
+            </div>
+
+            <nav aria-label="Navigation principale">
+                <ul class="tabs">
+                    <li><a href="#accueil" class="tab active" data-tab="index.html">
+                        <span class="tab-dot" aria-hidden="true"></span>index.html
+                    </a></li>
+                    <li><a href="#apropos" class="tab" data-tab="about.js">
+                        <span class="tab-dot" aria-hidden="true"></span>about.js
+                    </a></li>
+                    <li><a href="#projets" class="tab" data-tab="projects.json">
+                        <span class="tab-dot" aria-hidden="true"></span>projects.json
+                    </a></li>
+                    <li><a href="#contact" class="tab" data-tab="contact.md">
+                        <span class="tab-dot" aria-hidden="true"></span>contact.md
+                    </a></li>
+                </ul>
+            </nav>
+
+            <button class="menu-toggle" id="menuToggle" aria-label="Ouvrir le menu" aria-expanded="false" aria-controls="mobileNav">
+                <span></span><span></span><span></span>
+            </button>
+        </div>
+
+        <nav id="mobileNav" class="mobile-nav" aria-label="Navigation mobile">
+            <a href="#accueil">Accueil</a>
+            <a href="#apropos">À propos</a>
+            <a href="#projets">Projets</a>
+            <a href="#contact">Contact</a>
+        </nav>
+    </header>
+
+    <main>
+        <!-- ============ HERO / TERMINAL ============ -->
+        <section class="hero" id="accueil">
+            <div class="hero-inner">
+                <div class="terminal" role="img" aria-label="Terminal affichant la présentation de Steve Eding">
+                    <div class="terminal-bar">
+                        <div class="terminal-dots">
+                            <span></span><span></span><span></span>
+                        </div>
+                        <span class="terminal-title">zsh — steve@portfolio</span>
+                    </div>
+                    <div class="terminal-body" id="terminalBody">
+                        <!-- rempli en JS pour l'effet de frappe -->
+                    </div>
+                </div>
+
+                <h1 class="hero-title">
+                    Je conçois des produits web &amp; mobile
+                    <span class="accent">qui tiennent la route en production.</span>
+                </h1>
+                <p class="hero-sub">
+                    Steve Eding — Développeur Full Stack basé à Douala, Cameroun.
+                    Disponible pour vos projets freelance, du prototype au déploiement.
+                </p>
+
+                <div class="hero-cta">
+                    <a href="#projets" class="btn btn-primary">Voir mes projets</a>
+                    <a href="#contact" class="btn btn-ghost">Discuter d'un projet</a>
+                </div>
+
+                <div class="hero-status">
+                    <span class="status-dot" aria-hidden="true"></span>
+                    Disponible pour de nouvelles missions
+                </div>
+            </div>
+        </section>
+
+        <!-- ============ À PROPOS ============ -->
+        <section class="about" id="apropos">
+            <p class="eyebrow">// about.js</p>
+            <h2>À propos de moi</h2>
+
+            <div class="about-grid">
+                <div class="about-photo">
+                    <div class="photo-frame">
+                        <img src="" alt="Photo de profil de Steve Eding" id="profilePhoto">
+                        <div class="photo-fallback" id="photoFallback">SE</div>
+                    </div>
+                    <p class="photo-caption">Douala, Cameroun 🇨🇲</p>
+                </div>
+
+                <div class="about-content">
+                    <pre class="code-comment"><code>/**
+ * Développeur web &amp; mobile passionné, basé à Douala.
+ * Je conçois des applications complètes — de l'interface
+ * utilisateur jusqu'à l'API et la base de données —
+ * avec un souci constant de performance et de clarté.
+ *
+ * Toujours en train d'apprendre, toujours en train
+ * de livrer.
+ */</code></pre>
+
+                    <div class="skills">
+                        <p class="skills-label">Stack technique</p>
+                        <ul class="skill-list">
+                            <li>HTML5</li>
+                            <li>CSS3</li>
+                            <li>JavaScript</li>
+                            <li>React</li>
+                            <li>React Native</li>
+                            <li>Node.js</li>
+                            <li>Express</li>
+                            <li>MongoDB</li>
+                            <li>Git</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- ============ PROJETS ============ -->
+        <section class="projects" id="projets">
+            <p class="eyebrow">// projects.json</p>
+            <h2>Mes projets</h2>
+
+            <div class="project-grid">
+                <article class="project-card">
+                    <div class="project-head">
+                        <span class="file-icon" aria-hidden="true">◆</span>
+                        <span class="file-name">task-manager.app</span>
+                    </div>
+                    <h3>Application de gestion de tâches</h3>
+                    <p>Organisation de tâches en équipe avec tableaux, priorités et notifications en temps réel.</p>
+                    <ul class="stack-tags">
+                        <li>React</li><li>Node.js</li><li>MongoDB</li>
+                    </ul>
+                    <a href="#" class="project-link">Voir le projet →</a>
+                </article>
+
+                <article class="project-card">
+                    <div class="project-head">
+                        <span class="file-icon" aria-hidden="true">◆</span>
+                        <span class="file-name">portfolio.site</span>
+                    </div>
+                    <h3>Site web de portfolio</h3>
+                    <p>Vitrine personnelle pensée pour convertir les visiteurs en clients, rapide et responsive.</p>
+                    <ul class="stack-tags">
+                        <li>HTML</li><li>CSS</li><li>JavaScript</li>
+                    </ul>
+                    <a href="#" class="project-link">Voir le projet →</a>
+                </article>
+
+                <article class="project-card">
+                    <div class="project-head">
+                        <span class="file-icon" aria-hidden="true">◆</span>
+                        <span class="file-name">shop.store</span>
+                    </div>
+                    <h3>Application e-commerce</h3>
+                    <p>Boutique en ligne complète : catalogue, panier, paiement et espace administrateur.</p>
+                    <ul class="stack-tags">
+                        <li>React</li><li>Express</li><li>MongoDB</li>
+                    </ul>
+                    <a href="#" class="project-link">Voir le projet →</a>
+                </article>
+            </div>
+        </section>
+
+        <!-- ============ CONTACT ============ -->
+        <section class="contact" id="contact">
+            <p class="eyebrow">// contact.md</p>
+            <h2>Parlons de votre projet</h2>
+            <p class="contact-sub">Une idée, un site à créer, une application à développer ? Écrivez-moi.</p>
+
+            <form class="contact-form" id="contactForm" novalidate>
+                <div class="field">
+                    <label for="firstname">nom :</label>
+                    <input type="text" id="firstname" name="firstname" placeholder="Votre nom" required>
+                </div>
+                <div class="field">
+                    <label for="email">email :</label>
+                    <input type="email" id="email" name="email" placeholder="vous@exemple.com" required>
+                </div>
+                <div class="field">
+                    <label for="message">message :</label>
+                    <textarea id="message" name="message" rows="4" placeholder="Décrivez votre projet en quelques lignes..." required></textarea>
+                </div>
+                <button type="submit" class="btn btn-primary">Envoyer_message()</button>
+                <p class="form-status" id="formStatus" role="status" aria-live="polite"></p>
+            </form>
+        </section>
+    </main>
+
+    <footer>
+        <div class="footer-inner">
+            <div class="footer-brand">
+                <span class="logo-text">steve<span class="accent">.eding</span></span>
+                <p>Développeur Full Stack — Douala, Cameroun</p>
+            </div>
+
+            <ul class="footer-links">
+                <li><a href="mailto:edingsteve40@gmail.com">email</a></li>
+                <li><a href="https://www.facebook.com/steve.eding" target="_blank" rel="noopener noreferrer">facebook</a></li>
+                <li><a href="#" target="_blank" rel="noopener noreferrer">linkedin</a></li>
+                <li><a href="#" target="_blank" rel="noopener noreferrer">github</a></li>
+            </ul>
+        </div>
+        <p class="copyright">&copy; 2026 Steve Eding. Tous droits réservés.</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
